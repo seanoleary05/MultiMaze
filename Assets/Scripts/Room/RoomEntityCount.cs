@@ -28,7 +28,6 @@ public class RoomEntityCount : MonoBehaviour
     {
         if (player == null) return;
 
-        // only the room the player is in does the counting
         if (player.currentRoomName != roomName) return;
 
         int newCount = CountTagged();
